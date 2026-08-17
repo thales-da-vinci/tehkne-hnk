@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#11140f" />
+  <title>HNK: AFTERWORLD — AF-000S Web Runtime</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="view" aria-label="HNK AFTERWORLD Web Runtime"></canvas>
+  <header id="hud">
+    <div class="brand">
+      <strong>HNK: AFTERWORLD</strong>
+      <span>AF-000S · WEB RUNTIME · Tehkné Solutions</span>
+    </div>
+    <div class="controls">
+      <label>Estado
+        <select id="state">
+          <option value="H0">H0 · Normal</option>
+          <option value="H2">H2 · Anômalo</option>
+        </select>
+      </label>
+      <label>Luz
+        <select id="light">
+          <option value="neutral_noon">Neutral Noon</option>
+          <option value="overcast">Overcast</option>
+        </select>
+      </label>
+      <label>Câmera <select id="camera"></select></label>
+      <button id="bench" type="button">Benchmark 5s</button>
+    </div>
+    <output id="status">Inicializando…</output>
+  </header>
+  <aside id="legend">
+    <b>Web-first QA</b>
+    <span>Explorer → CIV-00 → Broken Ring</span>
+    <span>H2 local, sem glow obrigatório</span>
+  </aside>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
